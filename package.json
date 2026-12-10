@@ -3,7 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node server.js", "demo": "node server.js --accounting-demo", "test": "node --test" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --accounting-demo",
+    "test": "node --test",
+    "test:browser": "node scripts/verify/kongne-browser-check.mjs",
+    "test:accounting-browser": "node scripts/verify/kongne-accounting-browser-check.mjs",
+    "test:all": "npm test && npm run test:browser && npm run test:accounting-browser"
+  },
   "dependencies": { "nodemailer": "10.5.0" },
   "engines": { "node": ">=20" }
 }
