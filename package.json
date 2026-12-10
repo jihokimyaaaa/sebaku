@@ -1,0 +1,9 @@
+{
+  "name": "kongne-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js", "demo": "node server.js --accounting-demo", "test": "node --test" },
+  "dependencies": { "nodemailer": "10.5.0" },
+  "engines": { "node": ">=20" }
+}
