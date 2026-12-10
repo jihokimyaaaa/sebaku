@@ -42,25 +42,28 @@
   ]);
 
   const icon = {
-    basket: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-1.7 11H4.7L3 9Z"/><path d="m8 9 4-6 4 6M8 13v4m4-4v4m4-4v4"/></svg>',
-    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>',
-    left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
-    right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
-    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
-    menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
-    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>',
-    plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
-    minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>',
-    leaf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-8 0-14 3-14 10a6 6 0 0 0 6 6c7 0 8-8 8-16Z"/><path d="M4 21c3-5 7-8 12-11"/></svg>',
-    heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.7c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11a4.6 4.6 0 0 1 8.8-1.8 4.6 4.6 0 0 1 8.8 1.8Z"/></svg>',
-    hand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11 4.5a1.5 1.5 0 0 1 3 0V11 6a1.5 1.5 0 0 1 3 0v7l.5-2a1.6 1.6 0 0 1 3.1.8l-1.2 5.1A5 5 0 0 1 14.5 21H12a6 6 0 0 1-4.2-1.7L3.5 15a1.7 1.7 0 0 1 2.4-2.4L8 14.6"/></svg>',
-    spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 6.3L20 11l-6.3 1.7L12 19l-1.7-6.3L4 11l6.3-1.7L12 3Z"/><path d="m19 17 .7 2.3L22 20l-2.3.7L19 23l-.7-2.3L16 20l2.3-.7L19 17Z"/></svg>',
-    up: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>',
-    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>',
+    basket: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-1.7 11H4.7L3 9Z"/><path d="m8 9 4-6 4 6M8 13v4m4-4v4m4-4v4"/></svg>',
+    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>',
+    left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
+    right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
+    menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>',
+    plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+    minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>',
+    leaf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-8 0-14 3-14 10a6 6 0 0 0 6 6c7 0 8-8 8-16Z"/><path d="M4 21c3-5 7-8 12-11"/></svg>',
+    heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.7c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11a4.6 4.6 0 0 1 8.8-1.8 4.6 4.6 0 0 1 8.8 1.8Z"/></svg>',
+    hand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11 4.5a1.5 1.5 0 0 1 3 0V11 6a1.5 1.5 0 0 1 3 0v7l.5-2a1.6 1.6 0 0 1 3.1.8l-1.2 5.1A5 5 0 0 1 14.5 21H12a6 6 0 0 1-4.2-1.7L3.5 15a1.7 1.7 0 0 1 2.4-2.4L8 14.6"/></svg>',
+    spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 6.3L20 11l-6.3 1.7L12 19l-1.7-6.3L4 11l6.3-1.7L12 3Z"/><path d="m19 17 .7 2.3L22 20l-2.3.7L19 23l-.7-2.3L16 20l2.3-.7L19 17Z"/></svg>',
+    up: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>',
   };
 
-  function logo() {
-    return '<svg class="brand-mark" viewBox="0 0 120 72" role="img" aria-label="콩네상점 콩 캐릭터 로고"><path d="M8 42C20 17 90 9 112 38c-7 21-71 35-104 4Z" fill="#4b9070"/><ellipse cx="34" cy="31" rx="23" ry="22" fill="#70c66b"/><ellipse cx="63" cy="27" rx="25" ry="24" fill="#79ce72"/><ellipse cx="91" cy="33" rx="21" ry="20" fill="#6fbe63"/><g fill="#285c43"><circle cx="29" cy="29" r="1.8"/><circle cx="37" cy="29" r="1.8"/><path d="M31 35q2 3 4 0" fill="none" stroke="#285c43" stroke-width="1.4"/><circle cx="58" cy="25" r="1.8"/><circle cx="67" cy="25" r="1.8"/><path d="M60 32q2 3 4 0" fill="none" stroke="#285c43" stroke-width="1.4"/><circle cx="87" cy="31" r="1.7"/><circle cx="94" cy="31" r="1.7"/><path d="M88 37q2 3 4 0" fill="none" stroke="#285c43" stroke-width="1.4"/></g></svg>';
+  function logo(variant = 'header') {
+    if (variant === 'emblem') {
+      return '<img class="brand-mark brand-mark-emblem" src="images/brand-logo.png" width="84" height="84" alt="콩네상점 로고" decoding="async">';
+    }
+    return '<span class="brand-lockup"><img class="brand-mark" src="images/brand-logo.png" width="40" height="40" alt="" decoding="async"><span class="brand-wordmark">콩네상점</span></span>';
   }
 
   function illustration(kind, label = '') {
@@ -253,7 +256,7 @@
 
   function footer() {
     return `<footer class="site-footer"><div class="footer-inner">
-      <div class="footer-top"><a class="footer-brand" href="#home">${logo()}<span><strong>콩네상점</strong><p>학생의 손으로 배우는 일의 가치</p></span></a>
+      <div class="footer-top"><a class="footer-brand" href="#home">${logo('emblem')}<span><strong>콩네상점</strong><p>학생의 손으로 배우는 일의 가치</p></span></a>
         <nav class="footer-links" aria-label="하단 메뉴"><a href="#about">콩네상점 소개</a><a href="#products">상품 둘러보기</a><a href="#news">행사·새소식</a><a href="#contact">자주 묻는 질문</a>${state.user?.role === 'admin' ? '<a href="#manage">관리자</a>' : ''}</nav>
       </div>
       <p class="footer-note">콩네상점은 학생들이 기획하고 만들고 판매하며 자립과 협력의 가치를 배우는 교육 현장입니다.</p>
@@ -265,12 +268,12 @@
     const canAdd = purchaseLimit(p) > 0;
     return `<article class="product-card">
       <a class="product-card-link" href="#product/${encodeURIComponent(p.id)}" aria-label="${escapeHTML(p.name)} 상세 보기, ${productPrice(p)}">
-        <div class="product-card-media" aria-hidden="true">${shopImage(p.art)}</div>
-        <div class="product-card-body photo-card-copy">
-          <div class="product-meta"><span>${escapeHTML(p.categoryLabel)}</span><span>${productStatus(p)}</span></div>
+        <div class="product-card-media" aria-hidden="true">${shopImage(p.art)}<span class="product-status-badge" data-available="${canAdd ? 'true' : 'false'}">${productStatus(p)}</span></div>
+        <div class="product-card-body">
+          <div class="product-meta"><span>${escapeHTML(p.categoryLabel)}</span></div>
           <h3>${escapeHTML(p.name)}</h3>
           ${p.short ? `<p class="product-desc">${escapeHTML(p.short)}</p>` : ''}
-          <p class="product-card-price price">${productPrice(p)}</p>
+          <p class="product-card-price price${p.price == null ? ' price-pending' : ''}">${productPrice(p)}</p>
         </div>
       </a>
       <button class="quick-add" type="button" data-action="add-cart" data-id="${escapeHTML(p.id)}" aria-label="${escapeHTML(p.name)} 장바구니에 담기" ${canAdd ? '' : 'disabled'}>${icon.plus}</button>
@@ -529,7 +532,7 @@
         <input class="form-control" id="receipt-link" value="${escapeHTML(location.href)}" readonly>
         <button class="button button-outline button-small" type="button" data-action="copy-receipt">조회 링크 복사</button>
       </div>` : '<a class="button button-outline button-small" href="#account">내 거래 내역</a>';
-      panel.innerHTML = `<div class="login-brand">${logo()}<h2>${orderStatus(order)}</h2><p>${escapeHTML(order.id)} · ${escapeHTML(orderDate.format(new Date(order.createdAt)))}</p></div>
+      panel.innerHTML = `<div class="login-brand">${logo('emblem')}<h2>${orderStatus(order)}</h2><p>${escapeHTML(order.id)} · ${escapeHTML(orderDate.format(new Date(order.createdAt)))}</p></div>
         <div class="transaction-status">${transactionBadges(order)}</div>
         ${message ? `<p class="checkout-notice">${message}</p>` : ''}${lines}
         <div class="summary-total"><span>상품 합계</span><span>${money(order.total)}</span></div>
@@ -548,14 +551,14 @@
 
   function loginPage() {
     if (state.user) return `${pageHero('로그인 상태', '현재 계정에 로그인되어 있습니다.')}
-      <section class="page-section"><div class="container"><div class="login-card"><div class="login-brand">${logo()}<h1>${state.user.role === 'admin' ? '관리자' : '회원'} 계정</h1><p>${escapeHTML(state.user.username)}</p></div>${state.user.role === 'admin' ? '<a class="button button-dark" href="#manage">관리 화면 열기</a>' : '<a class="button button-dark" href="#products">상품 둘러보기</a>'}</div></div></section>`;
+      <section class="page-section"><div class="container"><div class="login-card"><div class="login-brand">${logo('emblem')}<h1>${state.user.role === 'admin' ? '관리자' : '회원'} 계정</h1><p>${escapeHTML(state.user.username)}</p></div>${state.user.role === 'admin' ? '<a class="button button-dark" href="#manage">관리 화면 열기</a>' : '<a class="button button-dark" href="#products">상품 둘러보기</a>'}</div></div></section>`;
     return `${pageHero(state.authMode === 'signup' ? '회원가입' : '로그인', '회원 계정은 주문 확인과 구매 흐름에 사용됩니다.')}
-      <section class="page-section"><div class="container"><form class="login-card" data-form="auth"><div class="login-brand">${logo()}<h1>${state.authMode === 'signup' ? '콩네상점 가입' : '어서 오세요'}</h1><p>일반 이용자 계정으로 안전하게 이용하세요.</p></div><div class="form-field"><label for="auth-username">아이디</label><input class="form-control" id="auth-username" name="username" required minlength="4" maxlength="24" pattern="[A-Za-z0-9_]+" autocomplete="username"></div><div class="form-field"><label for="auth-password">비밀번호</label><input class="form-control" id="auth-password" name="password" required ${state.authMode === 'signup' ? 'minlength="12"' : ''} maxlength="128" type="password" autocomplete="${state.authMode === 'signup' ? 'new-password' : 'current-password'}"><small class="form-help">회원가입은 12자 이상, 로그인은 기존 비밀번호를 입력하세요.</small></div><button class="button button-dark" type="submit">${state.authMode === 'signup' ? '회원가입' : '로그인'} ${icon.arrow}</button><p class="form-help" style="text-align:center;margin-top:17px">${state.authMode === 'signup' ? '이미 계정이 있나요? <button type="button" class="text-button" data-action="auth-mode" data-mode="login">로그인</button>' : '처음 방문하셨나요? <button type="button" class="text-button" data-action="auth-mode" data-mode="signup">회원가입</button>'}</p></form></div></section>`;
+      <section class="page-section"><div class="container"><form class="login-card" data-form="auth"><div class="login-brand">${logo('emblem')}<h1>${state.authMode === 'signup' ? '콩네상점 가입' : '어서 오세요'}</h1><p>일반 이용자 계정으로 안전하게 이용하세요.</p></div><div class="form-field"><label for="auth-username">아이디</label><input class="form-control" id="auth-username" name="username" required minlength="4" maxlength="24" pattern="[A-Za-z0-9_]+" autocomplete="username"></div><div class="form-field"><label for="auth-password">비밀번호</label><input class="form-control" id="auth-password" name="password" required ${state.authMode === 'signup' ? 'minlength="12"' : ''} maxlength="128" type="password" autocomplete="${state.authMode === 'signup' ? 'new-password' : 'current-password'}"><small class="form-help">회원가입은 12자 이상, 로그인은 기존 비밀번호를 입력하세요.</small></div><button class="button button-dark" type="submit">${state.authMode === 'signup' ? '회원가입' : '로그인'} ${icon.arrow}</button><p class="form-help" style="text-align:center;margin-top:17px">${state.authMode === 'signup' ? '이미 계정이 있나요? <button type="button" class="text-button" data-action="auth-mode" data-mode="login">로그인</button>' : '처음 방문하셨나요? <button type="button" class="text-button" data-action="auth-mode" data-mode="signup">회원가입</button>'}</p></form></div></section>`;
   }
 
   function changePasswordPage() {
     return `${pageHero('관리자 비밀번호 변경', '초기 접속 비밀번호를 바꾼 뒤 관리자 기능을 이용할 수 있습니다.')}
-      <section class="page-section"><div class="container"><form class="login-card" data-form="change-password"><div class="login-brand">${logo()}<h1>새 비밀번호 설정</h1><p>12자 이상의 새 비밀번호를 사용해 주세요.</p></div><div class="form-field"><label for="current-password">현재 비밀번호</label><input class="form-control" id="current-password" name="currentPassword" type="password" autocomplete="current-password" required></div><div class="form-field"><label for="new-password">새 비밀번호</label><input class="form-control" id="new-password" name="newPassword" type="password" minlength="12" maxlength="128" autocomplete="new-password" required></div><button class="button button-dark" type="submit">비밀번호 변경 ${icon.arrow}</button></form></div></section>`;
+      <section class="page-section"><div class="container"><form class="login-card" data-form="change-password"><div class="login-brand">${logo('emblem')}<h1>새 비밀번호 설정</h1><p>12자 이상의 새 비밀번호를 사용해 주세요.</p></div><div class="form-field"><label for="current-password">현재 비밀번호</label><input class="form-control" id="current-password" name="currentPassword" type="password" autocomplete="current-password" required></div><div class="form-field"><label for="new-password">새 비밀번호</label><input class="form-control" id="new-password" name="newPassword" type="password" minlength="12" maxlength="128" autocomplete="new-password" required></div><button class="button button-dark" type="submit">비밀번호 변경 ${icon.arrow}</button></form></div></section>`;
   }
 
   function accountPage() {

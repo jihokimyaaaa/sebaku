@@ -53,7 +53,7 @@ async function until(check, label, timeout = 6000) {
 
 try {
   await mkdir(join(directory, 'images'));
-  for (const name of ['server.js', 'package.json', 'order-mail.js', 'catalog.js', 'accounting.js', 'accounting-demo.js', 'index.html', 'app.js', 'styles.css', 'reference-overrides.css', 'favicon.svg', 'images/cookies.jpg', 'images/produce.jpg', 'images/silso.jpg']) {
+  for (const name of ['server.js', 'package.json', 'order-mail.js', 'catalog.js', 'accounting.js', 'accounting-demo.js', 'index.html', 'app.js', 'styles.css', 'reference-overrides.css', 'favicon.svg', 'images/cookies.jpg', 'images/produce.jpg', 'images/silso.jpg', 'images/brand-logo.png']) {
     await copyFile(join(project, name), join(directory, name));
   }
   const mock = join(directory, 'node_modules', 'nodemailer');
@@ -219,7 +219,21 @@ try {
   console.log('PASS desktop header: left grouped links, contact on right, one anchored dropdown, Enter/Tab/Escape, navigation and stable motto');
 
   await evaluate("document.querySelector('.workshop-grid').scrollIntoView({ block: 'center', behavior: 'instant' })");
-  await waitFor("document.querySelectorAll('.workshop-grid img').length === 3 && [...document.querySelectorAll('.workshop-grid img')].every((img) => img.naturalWidth > 0)", 'workshop photographs loaded');
+  await waitFor("document.querySelectorAll('.workshop-grid img').length === 3 && [...document.querySelectorAll('.workshop-grid img')].every((img) => img.naturalWidth > 0) && document.querySelector('.brand-mark')?.naturalWidth > 0", 'workshop photographs and brand logo loaded');
+  const workshopOverlay = await evaluate(`(() => {
+    const card = document.querySelector('.workshop-card');
+    const art = card.querySelector('.tile-art').getBoundingClientRect();
+    const box = card.getBoundingClientRect();
+    const copy = card.querySelector('.photo-card-copy');
+    const copyBox = copy.getBoundingClientRect();
+    return {
+      fullBleed: Math.abs(art.height - box.height) <= 1 && Math.abs(art.width - box.width) <= 1,
+      textInPhoto: copyBox.top > art.top && copyBox.bottom <= art.bottom + 1,
+      whiteText: getComputedStyle(copy.querySelector('h3')).color === 'rgb(255, 255, 255)',
+      readableShadow: getComputedStyle(copy).textShadow !== 'none' && getComputedStyle(copy, '::before').backgroundImage.includes('gradient'),
+    };
+  })()`);
+  assert.deepEqual(workshopOverlay, { fullBleed: true, textInPhoto: true, whiteText: true, readableShadow: true });
   const sources = await evaluate("[...document.querySelectorAll('.workshop-grid .workshop-card')].map((card) => [card.querySelector('h3').textContent, card.querySelector('img').getAttribute('src')])");
   assert.deepEqual(sources, [['세바쿠', 'images/cookies.jpg'], ['낭만농부', 'images/produce.jpg'], ['실소', 'images/silso.jpg']]);
   await writeFile(join(work, 'kongne-workshop-photo-preview.png'), Buffer.from((await cdp('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
@@ -234,25 +248,24 @@ try {
   await visit('#products');
   await exists('#product-search');
   await waitFor("document.querySelectorAll('.product-card').length === 11", 'all products');
-  const overlayChecks = await evaluate(`(() => {
+  const productCardChecks = await evaluate(`(() => {
     const card = document.querySelector('.product-card');
     card.scrollIntoView({ block: 'center', behavior: 'instant' });
     const media = card.querySelector('.product-card-media').getBoundingClientRect();
     const box = card.getBoundingClientRect();
-    const copy = card.querySelector('.photo-card-copy');
-    const copyBox = copy.getBoundingClientRect();
+    const body = card.querySelector('.product-card-body');
+    const bodyBox = body.getBoundingClientRect();
     const quickAdd = card.querySelector('.quick-add');
     const hitBox = quickAdd.getBoundingClientRect();
     const hit = document.elementFromPoint(hitBox.left + hitBox.width / 2, hitBox.top + hitBox.height / 2);
     return {
-      fullBleed: Math.abs(media.height - box.height) < 1 && Math.abs(media.width - box.width) < 1,
-      textInPhoto: copyBox.top > media.top && copyBox.bottom <= media.bottom + 1,
-      whiteText: getComputedStyle(copy.querySelector('h3')).color === 'rgb(255, 255, 255)',
-      readableShadow: getComputedStyle(copy).textShadow !== 'none' && getComputedStyle(copy, '::before').backgroundImage.includes('gradient'),
+      mediaWidthMatches: Math.abs(media.width - box.width) <= 3,
+      splitBelowMedia: bodyBox.top >= media.bottom - 1 && bodyBox.bottom <= box.bottom + 1,
+      darkInkTitle: getComputedStyle(body.querySelector('h3')).color === 'rgb(31, 36, 32)',
       cartHit: hit?.closest('.quick-add') === quickAdd,
     };
   })()`);
-  assert.deepEqual(overlayChecks, { fullBleed: true, textInPhoto: true, whiteText: true, readableShadow: true, cartHit: true });
+  assert.deepEqual(productCardChecks, { mediaWidthMatches: true, splitBelowMedia: true, darkInkTitle: true, cartHit: true });
   const cookieLink = '.product-card-link[href="#product/sebaku-walnut-choco"]';
   await click(cookieLink);
   await exists('.detail-art .shop-photo-cookie');

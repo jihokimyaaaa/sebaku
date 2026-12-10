@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
-import { copyFile, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
@@ -70,7 +70,8 @@ async function start(demo) {
 }
 
 try {
-  const files = ['server.js', 'package.json', 'accounting.js', 'accounting-demo.js', 'order-mail.js', 'catalog.js', 'index.html', 'app.js', 'styles.css', 'reference-overrides.css', 'favicon.svg'];
+  await mkdir(join(directory, 'images'));
+  const files = ['server.js', 'package.json', 'accounting.js', 'accounting-demo.js', 'order-mail.js', 'catalog.js', 'index.html', 'app.js', 'styles.css', 'reference-overrides.css', 'favicon.svg', 'images/brand-logo.png'];
   for (const name of files) await copyFile(join(project, name), join(directory, name));
   const origin = await start(true);
   edge = spawn(resolveBrowserExecutable(), [

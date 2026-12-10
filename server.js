@@ -636,6 +636,7 @@ async function handleRequest(req, res) {
         'images/cookies.jpg': 'image/jpeg',
         'images/produce.jpg': 'image/jpeg',
         'images/silso.jpg': 'image/jpeg',
+        'images/brand-logo.png': 'image/png',
       };
       if (!Object.hasOwn(types, requested)) return send(res, 404, { error: '파일을 찾을 수 없습니다.' });
       const filePath = join(ROOT, requested);
