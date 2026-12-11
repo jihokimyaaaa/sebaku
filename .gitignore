@@ -1,4 +1,8 @@
 data/
 node_modules/
+public/
+.vercel/
 .env
+.env.local
+.env*.local
 *.log

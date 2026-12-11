@@ -6,11 +6,19 @@
   "scripts": {
     "start": "node server.js",
     "demo": "node server.js --accounting-demo",
+    "build": "node scripts/build.mjs",
+    "lint": "node scripts/lint.mjs",
     "test": "node --test",
     "test:browser": "node scripts/verify/kongne-browser-check.mjs",
     "test:accounting-browser": "node scripts/verify/kongne-accounting-browser-check.mjs",
     "test:all": "npm test && npm run test:browser && npm run test:accounting-browser"
   },
-  "dependencies": { "nodemailer": "10.5.0" },
-  "engines": { "node": ">=20" }
+  "dependencies": {
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.120.0",
+    "nodemailer": "10.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
 }
